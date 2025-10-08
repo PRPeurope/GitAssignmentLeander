@@ -1,1 +1,36 @@
 Leander
+
+git clone https://github.com/PRPeurope/GitAssignmentLeander.git
+
+git config credential.username PRPEurope
+git config credential.password {Password}
+
+g b step1
+
+g g step1
+
+vim step1.txt
+
+vim step2.txt
+
+g a step1.txt
+
+g cm 'Add step1.txt'
+
+g a step2.txt
+
+g cm 'Add step2.txt'
+
+g g main
+
+g merge step1
+
+g g step1 
+
+vim step1.txt
+
+g cm 'Update step1 with commands run for assignment step 1'
+
+g b Step2
+
+g g Step2
